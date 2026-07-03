@@ -1,0 +1,35 @@
+{
+  "name": "smart-guard-tri-core-edge-ai",
+  "version": "1.0.0",
+  "description": "Tri-Core Edge AI Gas & Smoke Analytics System — Predictive IoT platform using Node.js, Python ML, and Gemini AI with two-way WhatsApp communication",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "simulate": "node simulator.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "iot",
+    "esp32",
+    "machine-learning",
+    "gemini-ai",
+    "gas-detection",
+    "edge-computing",
+    "whatsapp",
+    "smart-home"
+  ],
+  "author": "Abhiraj S (https://github.com/Itsabhirajurs)",
+  "license": "ISC",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Itsabhirajurs/IOT_Smart-Guard-Tri-Core-Edge-AI-Gas-Analytics-System.git"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "better-sqlite3": "^12.11.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "twilio": "^6.0.2"
+  }
+}
