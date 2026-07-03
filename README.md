@@ -578,9 +578,9 @@ This project was built as part of a Master's program IoT coursework. Feel free t
 ---
 
 <p align="center">
-  <em>Built with frustration, caffeine, and a lot of serial monitor debugging. 🔧☕</em>
+  <em>Built with frustration,and a lot of serial monitor debugging. 🔧☕</em>
 </p>
 
 <p align="center">
-  <strong>Abhiraj S</strong> · <a href="https://github.com/Itsabhirajurs">@Itsabhirajurs</a>
+  <strong>Abhishek Raj </strong> · <a href="https://github.com/Itsabhirajurs">@Itsabhirajurs</a>
 </p>
